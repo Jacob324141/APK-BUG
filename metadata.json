@@ -1,0 +1,6 @@
+{
+  "name": "Gojo X — Bug Simulator",
+  "description": "Interactive cyberpunk anime simulator hub featuring bug payload simulations, VPN tunnel simulator, carrier prefix lookup, remote sandbox controller, AI Gojo chat, and Infinite Void mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
